@@ -4,9 +4,6 @@ on:
   push:
     branches:
       - main
-    paths:
-      - "DynamicIceland-final.zip"
-      - ".github/workflows/android-apk.yml"
   workflow_dispatch:
 
 permissions:
