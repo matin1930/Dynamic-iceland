@@ -40,6 +40,9 @@ jobs:
           test -f extracted/DynamicIceland/settings.gradle.kts
           echo "PROJECT_DIR=$GITHUB_WORKSPACE/extracted/DynamicIceland" >> "$GITHUB_ENV"
 
+      - name: Patch ComposeView lifecycle owners
+        run: python3 .github/scripts/patch-project.py "$PROJECT_DIR"
+
       - name: Set up Gradle 8.7
         uses: gradle/actions/setup-gradle@v4
         with:
