@@ -30,3 +30,5 @@ if "lifecycle-viewmodel-ktx:2.7.0" not in build:
     gradle.write_text(build, encoding="utf-8")
 
 print("Patched ComposeView tree-owner APIs and added lifecycle-viewmodel-ktx.")
+
+# Build workflow trigger for Dynamic Iceland v1.4.0.
